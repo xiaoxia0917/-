@@ -1,0 +1,31 @@
+idf_component_register(
+    SRCS
+        "sensor_websocket_main.c"
+        "websocket_client.c"
+        "wifi_manager.c"
+
+        "dht11.c"
+        "mpu6050.c"
+        "mpu6050_calibration.c"
+        "euler_angles.c"
+        "max30102.c"
+        "fall_detection.c"
+        "mq2_smoke_sensor.c"
+        "dsp_algorithms.c"
+        "esp_dsp_lib.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_timer
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        json
+        esp_http_client
+        esp-tls
+        esp_netif
+        esp_adc
+)
+
